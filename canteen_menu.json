@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "dataset": "campus_canteen_menu",
+  "campus": "上海交通大学闵行校区（课程项目模拟场景）",
+  "data_status": "synthetic_demo",
+  "notice": "本文件为课程项目虚构演示菜单。餐厅位置、档口、菜品、价格和营业时间均为模拟信息，不代表上海交通大学真实供餐情况；实际信息请以学校官方通知和现场为准。",
+  "currency": "CNY",
+  "canteens": [
+    {
+      "id": "canteen_1",
+      "name": "第一餐厅",
+      "aliases": [
+        "一餐",
+        "第一食堂",
+        "一食堂"
+      ],
+      "location": {
+        "campus_zone": "东区生活区（模拟）",
+        "building": "第一餐饮楼（示例命名）",
+        "position_description": "位于东区生活区主路旁，靠近学生服务中心南侧（模拟方位）",
+        "nearby_landmarks": [
+          "学生服务中心",
+          "东区宿舍组团"
+        ]
+      },
+      "features": [
+        "川湘风味与家常小炒",
+        "盖饭、面食和现炒菜品",
+        "可选择不同口味与辣度"
+      ],
+      "opening_hours": {
+        "breakfast": "07:00-09:30",
+        "lunch": "10:45-13:30",
+        "dinner": "16:30-19:30"
+      },
+      "stalls": [
+        {
+          "name": "川香小炒档",
+          "cuisine": "川菜",
+          "dishes": [
+            {
+              "name": "川香牛肉盖饭",
+              "aliases": [
+                "牛肉饭",
+                "牛肉盖饭",
+                "香辣牛肉饭"
+              ],
+              "price": 18,
+              "spice_level": 3,
+              "flavor_tags": [
+                "香辣",
+                "酱香",
+                "牛肉"
+              ],
+              "description": "牛肉片与青椒快炒，酱香浓郁，适合喜欢较重口味的同学。"
+            },
+            {
+              "name": "麻婆豆腐饭",
+              "aliases": [
+                "麻婆豆腐盖饭",
+                "豆腐饭"
+              ],
+              "price": 14,
+              "spice_level": 2,
+              "flavor_tags": [
+                "麻香",
+                "豆腐",
+                "下饭"
+              ],
+              "description": "嫩豆腐配肉末和豆瓣酱，麻香明显，可选中等辣度。"
+            },
+            {
+              "name": "鱼香肉丝饭",
+              "aliases": [
+                "鱼香肉丝盖饭"
+              ],
+              "price": 16,
+              "spice_level": 1,
+              "flavor_tags": [
+                "酸甜",
+                "蒜香",
+                "微辣"
+              ],
+              "description": "肉丝搭配木耳和胡萝卜，酸甜味为主，带少量辣味。"
+            }
+          ]
+        },
+        {
+          "name": "家常盖饭档",
+          "cuisine": "家常菜",
+          "dishes": [
+            {
+              "name": "宫保鸡丁饭",
+              "aliases": [
+                "宫保鸡丁盖饭"
+              ],
+              "price": 16,
+              "spice_level": 1,
+              "flavor_tags": [
+                "酸甜",
+                "坚果香",
+                "微辣"
+              ],
+              "description": "鸡丁、花生和黄瓜丁搭配，酸甜均衡。"
+            },
+            {
+              "name": "土豆烧牛肉饭",
+              "aliases": [
+                "土豆牛肉饭",
+                "土豆炖牛肉饭"
+              ],
+              "price": 19,
+              "spice_level": 0,
+              "flavor_tags": [
+                "咸鲜",
+                "炖菜",
+                "不辣"
+              ],
+              "description": "土豆与牛肉慢炖入味，口味温和，适合不吃辣的人。"
+            },
+            {
+              "name": "香菇滑鸡饭",
+              "aliases": [
+                "香菇鸡肉饭",
+                "滑鸡饭"
+              ],
+              "price": 17,
+              "spice_level": 0,
+              "flavor_tags": [
+                "鲜香",
+                "菌菇",
+                "清淡"
+              ],
+              "description": "鸡肉片与香菇滑炒，酱汁清爽，配米饭食用。"
+            }
+          ]
+        },
+        {
+          "name": "特色小吃档",
+          "cuisine": "地方小吃",
+          "dishes": [
+            {
+              "name": "酸汤肥牛米线",
+              "aliases": [
+                "肥牛米线",
+                "酸汤米线"
+              ],
+              "price": 19,
+              "spice_level": 2,
+              "flavor_tags": [
+                "酸汤",
+                "鲜香",
+                "中辣"
+              ],
+              "description": "番茄与酸汤底搭配肥牛和米线，酸味突出，辣度适中。"
+            },
+            {
+              "name": "葱油拌面",
+              "aliases": [
+                "葱油面"
+              ],
+              "price": 12,
+              "spice_level": 0,
+              "flavor_tags": [
+                "葱香",
+                "咸鲜",
+                "不辣"
+              ],
+              "description": "细面拌入自制葱油和酱汁，简单耐吃。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canteen_2",
+      "name": "第二餐厅",
+      "aliases": [
+        "二餐",
+        "第二食堂",
+        "二食堂"
+      ],
+      "location": {
+        "campus_zone": "中部教学区（模拟）",
+        "building": "第二餐饮楼（示例命名）",
+        "position_description": "位于中部教学区与生活区连接道路旁，靠近教学楼群（模拟方位）",
+        "nearby_landmarks": [
+          "东上院",
+          "中部主干道"
+        ]
+      },
+      "features": [
+        "湘味小炒与现炒盖饭",
+        "北方家常菜和蒸炖套餐",
+        "荤素搭配，口味选择较多"
+      ],
+      "opening_hours": {
+        "breakfast": "07:00-09:30",
+        "lunch": "10:45-13:30",
+        "dinner": "16:30-19:30"
+      },
+      "stalls": [
+        {
+          "name": "湘味现炒档",
+          "cuisine": "湘菜",
+          "dishes": [
+            {
+              "name": "小炒黄牛肉饭",
+              "aliases": [
+                "黄牛肉饭",
+                "小炒牛肉饭"
+              ],
+              "price": 22,
+              "spice_level": 3,
+              "flavor_tags": [
+                "鲜辣",
+                "锅气",
+                "牛肉"
+              ],
+              "description": "牛肉与青红椒大火快炒，锅气足，口味偏重。"
+            },
+            {
+              "name": "剁椒鱼块饭",
+              "aliases": [
+                "剁椒鱼饭",
+                "鱼块饭"
+              ],
+              "price": 20,
+              "spice_level": 2,
+              "flavor_tags": [
+                "剁椒",
+                "鲜香",
+                "中辣"
+              ],
+              "description": "鱼块蒸制后淋剁椒酱汁，突出鱼肉鲜味。"
+            },
+            {
+              "name": "农家小炒肉饭",
+              "aliases": [
+                "辣椒炒肉饭",
+                "小炒肉饭"
+              ],
+              "price": 19,
+              "spice_level": 3,
+              "flavor_tags": [
+                "咸香",
+                "锅气",
+                "重口味"
+              ],
+              "description": "五花肉与青椒快炒，咸香下饭，适合能吃较辣口味的人。"
+            }
+          ]
+        },
+        {
+          "name": "北方家常档",
+          "cuisine": "北方菜",
+          "dishes": [
+            {
+              "name": "番茄牛腩饭",
+              "aliases": [
+                "西红柿牛腩饭",
+                "牛腩盖饭"
+              ],
+              "price": 21,
+              "spice_level": 0,
+              "flavor_tags": [
+                "番茄",
+                "酸甜",
+                "炖煮"
+              ],
+              "description": "牛腩与番茄慢炖，汤汁浓郁，酸甜柔和。"
+            },
+            {
+              "name": "木须肉盖饭",
+              "aliases": [
+                "木须肉饭"
+              ],
+              "price": 16,
+              "spice_level": 0,
+              "flavor_tags": [
+                "家常",
+                "咸鲜",
+                "鸡蛋"
+              ],
+              "description": "鸡蛋、木耳、黄瓜和肉片组合，口味清爽。"
+            },
+            {
+              "name": "黑椒鸡排饭",
+              "aliases": [
+                "黑椒鸡排盖饭",
+                "鸡排饭"
+              ],
+              "price": 18,
+              "spice_level": 1,
+              "flavor_tags": [
+                "黑椒",
+                "煎烤",
+                "微辣"
+              ],
+              "description": "鸡排煎至外层微脆，搭配黑椒汁和时蔬。"
+            }
+          ]
+        },
+        {
+          "name": "蒸炖套餐档",
+          "cuisine": "蒸菜",
+          "dishes": [
+            {
+              "name": "香芋蒸排骨饭",
+              "aliases": [
+                "芋头蒸排骨饭"
+              ],
+              "price": 20,
+              "spice_level": 0,
+              "flavor_tags": [
+                "蒸制",
+                "咸鲜",
+                "软糯"
+              ],
+              "description": "排骨与香芋蒸制，口感软糯，味道醇厚。"
+            },
+            {
+              "name": "咖喱鸡肉饭",
+              "aliases": [
+                "咖喱饭",
+                "鸡肉咖喱饭"
+              ],
+              "price": 17,
+              "spice_level": 1,
+              "flavor_tags": [
+                "咖喱香",
+                "微辣",
+                "浓郁"
+              ],
+              "description": "鸡肉和土豆搭配温和咖喱汁，香气明显但辣度较低。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canteen_3",
+      "name": "第三餐厅",
+      "aliases": [
+        "三餐",
+        "第三食堂",
+        "三食堂"
+      ],
+      "location": {
+        "campus_zone": "西部运动区（模拟）",
+        "building": "第三餐饮楼（示例命名）",
+        "position_description": "位于西部运动区与教学区之间，靠近体育场北侧道路（模拟方位）",
+        "nearby_landmarks": [
+          "体育场",
+          "室外篮球场"
+        ]
+      },
+      "features": [
+        "北方面食与手工面点",
+        "饺子、馄饨和汤面",
+        "经济套餐与现做主食"
+      ],
+      "opening_hours": {
+        "breakfast": "07:00-09:30",
+        "lunch": "10:45-13:30",
+        "dinner": "16:30-19:00"
+      },
+      "stalls": [
+        {
+          "name": "面食档",
+          "cuisine": "北方面食",
+          "dishes": [
+            {
+              "name": "红烧牛肉面",
+              "aliases": [
+                "牛肉面",
+                "红烧牛肉汤面"
+              ],
+              "price": 18,
+              "spice_level": 1,
+              "flavor_tags": [
+                "卤香",
+                "咸鲜",
+                "微辣"
+              ],
+              "description": "牛肉汤底醇厚，配青菜和面条，可按需调整辣油。"
+            },
+            {
+              "name": "番茄鸡蛋面",
+              "aliases": [
+                "西红柿鸡蛋面"
+              ],
+              "price": 13,
+              "spice_level": 0,
+              "flavor_tags": [
+                "番茄",
+                "酸甜",
+                "清淡"
+              ],
+              "description": "番茄汤底搭配鸡蛋和青菜，口味清爽。"
+            },
+            {
+              "name": "重庆小面",
+              "aliases": [
+                "麻辣小面",
+                "小面"
+              ],
+              "price": 14,
+              "spice_level": 3,
+              "flavor_tags": [
+                "麻香",
+                "花椒",
+                "重辣"
+              ],
+              "description": "花椒、辣椒油和芽菜构成典型麻辣风味。"
+            }
+          ]
+        },
+        {
+          "name": "手工面点档",
+          "cuisine": "面点",
+          "dishes": [
+            {
+              "name": "猪肉白菜水饺",
+              "aliases": [
+                "白菜猪肉饺子",
+                "猪肉饺子"
+              ],
+              "price": 16,
+              "spice_level": 0,
+              "flavor_tags": [
+                "鲜香",
+                "面食",
+                "不辣"
+              ],
+              "description": "手工水饺以猪肉和白菜为馅，搭配醋或蒜汁。"
+            },
+            {
+              "name": "香菇鸡肉馄饨",
+              "aliases": [
+                "鸡肉馄饨",
+                "香菇馄饨"
+              ],
+              "price": 15,
+              "spice_level": 0,
+              "flavor_tags": [
+                "清鲜",
+                "菌菇",
+                "汤食"
+              ],
+              "description": "鸡肉与香菇馅料搭配清汤，适合清淡口味。"
+            },
+            {
+              "name": "韭菜鸡蛋锅贴",
+              "aliases": [
+                "锅贴",
+                "韭菜鸡蛋煎饺"
+              ],
+              "price": 14,
+              "spice_level": 1,
+              "flavor_tags": [
+                "煎香",
+                "韭菜",
+                "微辣可选"
+              ],
+              "description": "底部煎至金黄，内馅为韭菜和鸡蛋，可搭配辣酱。"
+            }
+          ]
+        },
+        {
+          "name": "特色汤面档",
+          "cuisine": "地方风味面食",
+          "dishes": [
+            {
+              "name": "酸菜鱼米线",
+              "aliases": [
+                "酸菜鱼粉",
+                "酸菜鱼米粉"
+              ],
+              "price": 19,
+              "spice_level": 2,
+              "flavor_tags": [
+                "酸爽",
+                "鲜香",
+                "中辣"
+              ],
+              "description": "酸菜汤底搭配鱼片和米线，酸味与香料味平衡。"
+            },
+            {
+              "name": "葱香排骨汤面",
+              "aliases": [
+                "排骨面",
+                "排骨汤面"
+              ],
+              "price": 17,
+              "spice_level": 0,
+              "flavor_tags": [
+                "葱香",
+                "骨汤",
+                "清淡"
+              ],
+              "description": "排骨熬汤配面条，汤味鲜美，适合不吃辣的同学。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canteen_4",
+      "name": "第四餐厅",
+      "aliases": [
+        "四餐",
+        "第四食堂",
+        "四食堂"
+      ],
+      "location": {
+        "campus_zone": "南部宿舍区（模拟）",
+        "building": "第四餐饮楼（示例命名）",
+        "position_description": "位于南部宿舍区生活道路旁，靠近学生宿舍组团（模拟方位）",
+        "nearby_landmarks": [
+          "南区宿舍",
+          "生活服务街"
+        ]
+      },
+      "features": [
+        "粤式烧味与蒸菜",
+        "粥品、汤品和轻食",
+        "清淡口味选择丰富"
+      ],
+      "opening_hours": {
+        "breakfast": "07:00-09:30",
+        "lunch": "10:45-13:30",
+        "dinner": "16:30-19:00"
+      },
+      "stalls": [
+        {
+          "name": "粤式烧味档",
+          "cuisine": "粤菜",
+          "dishes": [
+            {
+              "name": "蜜汁叉烧饭",
+              "aliases": [
+                "叉烧饭",
+                "烧味饭"
+              ],
+              "price": 19,
+              "spice_level": 0,
+              "flavor_tags": [
+                "蜜汁",
+                "甜咸",
+                "烧味"
+              ],
+              "description": "叉烧表面带有蜜汁香气，搭配米饭和时蔬。"
+            },
+            {
+              "name": "白切鸡饭",
+              "aliases": [
+                "鸡肉饭",
+                "白切鸡盖饭"
+              ],
+              "price": 18,
+              "spice_level": 0,
+              "flavor_tags": [
+                "清鲜",
+                "姜葱",
+                "清淡"
+              ],
+              "description": "白切鸡肉质细嫩，搭配姜葱蘸料，整体口味清爽。"
+            },
+            {
+              "name": "豉汁蒸排骨饭",
+              "aliases": [
+                "蒸排骨饭",
+                "豆豉排骨饭"
+              ],
+              "price": 20,
+              "spice_level": 1,
+              "flavor_tags": [
+                "豉香",
+                "蒸制",
+                "微辣可选"
+              ],
+              "description": "排骨以豆豉蒸制，咸鲜味突出，可选择不加辣椒。"
+            }
+          ]
+        },
+        {
+          "name": "粥粉面档",
+          "cuisine": "粤式简餐",
+          "dishes": [
+            {
+              "name": "皮蛋瘦肉粥",
+              "aliases": [
+                "皮蛋粥",
+                "瘦肉粥"
+              ],
+              "price": 11,
+              "spice_level": 0,
+              "flavor_tags": [
+                "粥品",
+                "咸鲜",
+                "清淡"
+              ],
+              "description": "皮蛋与瘦肉熬煮成粥，适合早餐或清淡用餐。"
+            },
+            {
+              "name": "鲜虾云吞面",
+              "aliases": [
+                "虾云吞面",
+                "云吞面"
+              ],
+              "price": 19,
+              "spice_level": 0,
+              "flavor_tags": [
+                "鲜虾",
+                "清汤",
+                "面食"
+              ],
+              "description": "鲜虾云吞搭配细面和清汤，口味鲜美。"
+            },
+            {
+              "name": "滑蛋牛肉饭",
+              "aliases": [
+                "牛肉滑蛋饭"
+              ],
+              "price": 20,
+              "spice_level": 0,
+              "flavor_tags": [
+                "嫩滑",
+                "蛋香",
+                "咸鲜"
+              ],
+              "description": "牛肉片与嫩滑鸡蛋搭配，口感柔软。"
+            }
+          ]
+        },
+        {
+          "name": "轻食简餐档",
+          "cuisine": "轻食",
+          "dishes": [
+            {
+              "name": "照烧鸡腿饭",
+              "aliases": [
+                "照烧鸡饭",
+                "鸡腿照烧饭"
+              ],
+              "price": 18,
+              "spice_level": 1,
+              "flavor_tags": [
+                "照烧",
+                "甜咸",
+                "微辣"
+              ],
+              "description": "鸡腿肉配照烧酱汁，甜咸适中，搭配蔬菜。"
+            },
+            {
+              "name": "番茄芝士焗饭",
+              "aliases": [
+                "芝士焗饭",
+                "番茄焗饭"
+              ],
+              "price": 20,
+              "spice_level": 0,
+              "flavor_tags": [
+                "奶香",
+                "番茄",
+                "焗烤"
+              ],
+              "description": "番茄酱汁、芝士和米饭焗烤，奶香浓郁。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canteen_5",
+      "name": "第五餐厅",
+      "aliases": [
+        "五餐",
+        "第五食堂",
+        "五食堂"
+      ],
+      "location": {
+        "campus_zone": "北部科研生活区（模拟）",
+        "building": "第五餐饮楼（示例命名）",
+        "position_description": "位于北部科研生活区，靠近实验楼与宿舍连接道路（模拟方位）",
+        "nearby_landmarks": [
+          "实验楼群",
+          "北区宿舍"
+        ]
+      },
+      "features": [
+        "多风味融合简餐",
+        "日韩风味与特色小吃",
+        "晚间简餐和自选套餐"
+      ],
+      "opening_hours": {
+        "breakfast": "07:00-09:30",
+        "lunch": "10:45-13:30",
+        "dinner": "16:30-20:00"
+      },
+      "stalls": [
+        {
+          "name": "日韩风味档",
+          "cuisine": "日韩料理",
+          "dishes": [
+            {
+              "name": "照烧肥牛饭",
+              "aliases": [
+                "肥牛照烧饭"
+              ],
+              "price": 21,
+              "spice_level": 1,
+              "flavor_tags": [
+                "照烧",
+                "甜咸",
+                "牛肉"
+              ],
+              "description": "肥牛片搭配照烧汁和洋葱，口味偏甜咸。"
+            },
+            {
+              "name": "韩式石锅拌饭",
+              "aliases": [
+                "石锅拌饭",
+                "韩式拌饭"
+              ],
+              "price": 19,
+              "spice_level": 2,
+              "flavor_tags": [
+                "韩式酱香",
+                "锅巴",
+                "中辣"
+              ],
+              "description": "米饭配牛肉、鸡蛋和蔬菜，拌入韩式辣酱，辣度适中。"
+            },
+            {
+              "name": "日式咖喱猪排饭",
+              "aliases": [
+                "猪排咖喱饭",
+                "日式咖喱饭"
+              ],
+              "price": 22,
+              "spice_level": 1,
+              "flavor_tags": [
+                "咖喱香",
+                "炸物",
+                "微辣"
+              ],
+              "description": "炸猪排搭配浓稠日式咖喱，香味温和。"
+            }
+          ]
+        },
+        {
+          "name": "砂锅与小吃档",
+          "cuisine": "砂锅小吃",
+          "dishes": [
+            {
+              "name": "番茄肥牛砂锅",
+              "aliases": [
+                "肥牛砂锅",
+                "番茄牛肉砂锅"
+              ],
+              "price": 22,
+              "spice_level": 0,
+              "flavor_tags": [
+                "番茄",
+                "酸甜",
+                "砂锅"
+              ],
+              "description": "番茄汤底搭配肥牛和蔬菜，适合喜欢汤食的人。"
+            },
+            {
+              "name": "酸辣粉",
+              "aliases": [
+                "重庆酸辣粉"
+              ],
+              "price": 13,
+              "spice_level": 3,
+              "flavor_tags": [
+                "酸辣",
+                "花生",
+                "重辣"
+              ],
+              "description": "红薯粉搭配醋、辣椒油和花生碎，酸辣味突出。"
+            },
+            {
+              "name": "菌菇鸡汤砂锅饭",
+              "aliases": [
+                "菌菇鸡汤饭",
+                "鸡汤砂锅"
+              ],
+              "price": 20,
+              "spice_level": 0,
+              "flavor_tags": [
+                "菌菇",
+                "鸡汤",
+                "鲜香"
+              ],
+              "description": "鸡汤搭配多种菌菇和米饭，汤鲜味浓。"
+            }
+          ]
+        },
+        {
+          "name": "特色盖饭档",
+          "cuisine": "融合菜",
+          "dishes": [
+            {
+              "name": "黑椒牛柳饭",
+              "aliases": [
+                "牛柳饭",
+                "黑椒牛肉饭"
+              ],
+              "price": 21,
+              "spice_level": 2,
+              "flavor_tags": [
+                "黑椒",
+                "煎炒",
+                "中等辛香"
+              ],
+              "description": "牛柳与洋葱、彩椒快炒，黑胡椒香气明显。"
+            },
+            {
+              "name": "蒜香虾仁炒饭",
+              "aliases": [
+                "虾仁炒饭",
+                "蒜香炒饭"
+              ],
+              "price": 19,
+              "spice_level": 0,
+              "flavor_tags": [
+                "蒜香",
+                "海鲜",
+                "炒饭"
+              ],
+              "description": "虾仁、鸡蛋和米饭大火翻炒，蒜香突出。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
